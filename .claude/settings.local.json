@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python media_organizer.py)",
+      "Bash(pip install:*)",
+      "Bash(py --list)",
+      "Bash(py:*)",
+      "Bash(uv:*)",
+      "Bash(.venv/Scripts/python.exe media_organizer.py)"
+    ]
+  }
+}

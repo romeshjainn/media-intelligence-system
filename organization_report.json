@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-03-27T00:04:47.245328",
+  "source_drive": "D:",
+  "dry_run": false,
+  "statistics": {
+    "images": 2335,
+    "pdfs": 199,
+    "videos": 350,
+    "spreadsheets": 6
+  },
+  "organized_to": "D:ORGANIZED_MEDIA"
+}

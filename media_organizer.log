@@ -1,0 +1,252 @@
+2026-03-26 23:53:38,599 - INFO - Starting Media Organizer - Dry Run: True
+2026-03-26 23:53:38,601 - INFO - Scanning D:\TESTTEST recursively...
+2026-03-26 23:53:38,601 - INFO - Skipping 2 paths:
+2026-03-26 23:53:38,601 - INFO -   - D:\GG Wedding
+2026-03-26 23:53:38,601 - INFO -   - D:\drive-download-20250909T152310Z-1-001.zip
+2026-03-26 23:53:55,470 - INFO - Scan complete! Found 68 files
+2026-03-26 23:53:55,470 - INFO - Finding similar images...
+2026-03-26 23:53:55,568 - INFO - Found 2 groups of similar images
+2026-03-26 23:53:55,568 - INFO - Organizing images...
+2026-03-26 23:53:55,569 - INFO - [DRY RUN] Move: D:\TESTTEST\DGMonk NewYear Party\DSC_4071 (1).JPG -> D:\TESTTEST\ORGANIZED_MEDIA\01_PHOTOS\2025\12_December\Similar_DSC_4071 (1)\DSC_4071 (1).JPG
+2026-03-26 23:53:55,569 - INFO - [DRY RUN] Move: D:\TESTTEST\DGMonk NewYear Party\DSC_4071 (2).JPG -> D:\TESTTEST\ORGANIZED_MEDIA\01_PHOTOS\2025\12_December\Similar_DSC_4071 (1)\DSC_4071 (2).JPG
+2026-03-26 23:53:55,569 - INFO - [DRY RUN] Move: D:\TESTTEST\DGMonk NewYear Party\DSC_4071.JPG -> D:\TESTTEST\ORGANIZED_MEDIA\01_PHOTOS\2025\12_December\Similar_DSC_4071 (1)\DSC_4071.JPG
+2026-03-26 23:53:55,569 - INFO - [DRY RUN] Move: D:\TESTTEST\DGMonk NewYear Party\DSC_4484.JPG -> D:\TESTTEST\ORGANIZED_MEDIA\01_PHOTOS\2025\12_December\Similar_DSC_4484\DSC_4484.JPG
+2026-03-26 23:53:55,569 - INFO - [DRY RUN] Move: D:\TESTTEST\DGMonk NewYear Party\DSC_4485 (1).JPG -> D:\TESTTEST\ORGANIZED_MEDIA\01_PHOTOS\2025\12_December\Similar_DSC_4484\DSC_4485 (1).JPG
+2026-03-26 23:53:55,569 - INFO - [DRY RUN] Move: D:\TESTTEST\DGMonk NewYear Party\DSC_4485.JPG -> D:\TESTTEST\ORGANIZED_MEDIA\01_PHOTOS\2025\12_December\Similar_DSC_4484\DSC_4485.JPG
+2026-03-26 23:53:55,569 - INFO - Organizing videos...
+2026-03-26 23:53:55,569 - INFO - Organizing PDFs...
+2026-03-26 23:53:55,569 - INFO - Organizing spreadsheets...
+2026-03-26 23:53:55,614 - INFO - [DRY RUN] Move: D:\TESTTEST\Projects\Book1.xlsx -> D:\TESTTEST\ORGANIZED_MEDIA\04_SPREADSHEETS\xlsx\Book1.xlsx
+2026-03-26 23:53:55,615 - INFO - 
+==================================================
+2026-03-26 23:53:55,615 - INFO - ORGANIZATION REPORT
+2026-03-26 23:53:55,615 - INFO - ==================================================
+2026-03-26 23:53:55,616 - INFO - Total Images: 66
+2026-03-26 23:53:55,616 - INFO - Total Videos: 0
+2026-03-26 23:53:55,616 - INFO - Total PDFs: 0
+2026-03-26 23:53:55,616 - INFO - Total Spreadsheets: 1
+2026-03-26 23:53:55,616 - INFO - Organized to: D:\TESTTEST\ORGANIZED_MEDIA
+2026-03-26 23:53:55,616 - INFO - Report saved to: organization_report.json
+2026-03-26 23:53:55,616 - INFO - ==================================================
+
+2026-03-26 23:53:55,626 - INFO - Review the log above, then run with dry_run=False to execute
+2026-03-26 23:57:46,374 - INFO - Starting Media Organizer - Dry Run: False
+2026-03-26 23:57:46,374 - INFO - Scanning D:\TESTTEST recursively...
+2026-03-26 23:57:46,375 - INFO - Skipping 2 paths:
+2026-03-26 23:57:46,375 - INFO -   - D:\drive-download-20250909T152310Z-1-001.zip
+2026-03-26 23:57:46,375 - INFO -   - D:\GG Wedding
+2026-03-26 23:57:55,921 - INFO - Scan complete! Found 68 files
+2026-03-26 23:57:55,921 - INFO - Finding similar images...
+2026-03-26 23:57:56,018 - INFO - Found 2 groups of similar images
+2026-03-26 23:57:56,018 - INFO - Organizing images...
+2026-03-26 23:57:56,024 - INFO - Organizing videos...
+2026-03-26 23:57:56,024 - INFO - Organizing PDFs...
+2026-03-26 23:57:56,024 - INFO - Organizing spreadsheets...
+2026-03-26 23:57:56,073 - ERROR - Error organizing spreadsheet D:\TESTTEST\Projects\Book1.xlsx: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\TESTTEST\\Projects\\Book1.xlsx'
+2026-03-26 23:57:56,074 - INFO - 
+==================================================
+2026-03-26 23:57:56,074 - INFO - ORGANIZATION REPORT
+2026-03-26 23:57:56,074 - INFO - ==================================================
+2026-03-26 23:57:56,075 - INFO - Total Images: 66
+2026-03-26 23:57:56,075 - INFO - Total Videos: 0
+2026-03-26 23:57:56,075 - INFO - Total PDFs: 0
+2026-03-26 23:57:56,075 - INFO - Total Spreadsheets: 1
+2026-03-26 23:57:56,076 - INFO - Organized to: D:\TESTTEST\ORGANIZED_MEDIA
+2026-03-26 23:57:56,076 - INFO - Report saved to: organization_report.json
+2026-03-26 23:57:56,076 - INFO - ==================================================
+
+2026-03-27 00:01:54,497 - INFO - Starting Media Organizer - Dry Run: False
+2026-03-27 00:01:54,506 - INFO - Scanning D: recursively...
+2026-03-27 00:01:54,507 - INFO - Skipping 2 paths:
+2026-03-27 00:01:54,507 - INFO -   - D:\drive-download-20250909T152310Z-1-001.zip
+2026-03-27 00:01:54,508 - INFO -   - D:\GG Wedding
+2026-03-27 00:01:54,517 - INFO - Skipping directory: D:GG Wedding
+2026-03-27 00:01:55,088 - WARNING - PNG file does not have exif data.
+2026-03-27 00:01:55,089 - INFO - Skipping file: D:drive-download-20250909T152310Z-1-001.zip
+2026-03-27 00:01:55,184 - WARNING - PNG file does not have exif data.
+2026-03-27 00:01:55,352 - WARNING - PNG file does not have exif data.
+2026-03-27 00:02:03,971 - WARNING - Could not read PDF D:Download\AirtelPaymentsBank_XXXXXX9156 (1).pdf: 
+2026-03-27 00:02:03,976 - WARNING - Could not read PDF D:Download\AirtelPaymentsBank_XXXXXX9156.pdf: 
+2026-03-27 00:02:04,078 - WARNING - Could not read PDF D:Download\EAadhaar_0221012410413220240612100158_16062024114815 (1).pdf: 
+2026-03-27 00:02:04,087 - WARNING - Could not read PDF D:Download\EAadhaar_0221012410413220240612100158_16062024114815.pdf: 
+2026-03-27 00:02:04,095 - WARNING - Could not read PDF D:Download\EAadhaar_0221012410413220240612100158_16062024115442.pdf: 
+2026-03-27 00:02:04,100 - WARNING - Could not read PDF D:Download\EAadhaar_0221012410413220240612100158_31072024173034.pdf: 
+2026-03-27 00:02:04,171 - WARNING - Could not read PDF D:Download\Pdf 10th Marksheet .pdf: No /Root object! - Is this really a PDF?
+2026-03-27 00:02:04,436 - INFO - Scanned 100 files...
+2026-03-27 00:02:04,498 - WARNING - Could not read PDF D:DownloadA\AirtelPaymentsBank_XXXXXX9156 (1).pdf: 
+2026-03-27 00:02:04,503 - WARNING - Could not read PDF D:DownloadA\AirtelPaymentsBank_XXXXXX9156.pdf: 
+2026-03-27 00:02:04,597 - WARNING - Could not read PDF D:DownloadA\EAadhaar_0221012410413220240612100158_16062024114815 (1).pdf: 
+2026-03-27 00:02:04,606 - WARNING - Could not read PDF D:DownloadA\EAadhaar_0221012410413220240612100158_16062024114815.pdf: 
+2026-03-27 00:02:04,612 - WARNING - Could not read PDF D:DownloadA\EAadhaar_0221012410413220240612100158_16062024115442.pdf: 
+2026-03-27 00:02:04,618 - WARNING - Could not read PDF D:DownloadA\EAadhaar_0221012410413220240612100158_31072024173034.pdf: 
+2026-03-27 00:02:04,683 - WARNING - Could not read PDF D:DownloadA\Pdf 10th Marksheet .pdf: No /Root object! - Is this really a PDF?
+2026-03-27 00:02:05,547 - INFO - Scanned 200 files...
+2026-03-27 00:02:06,733 - INFO - Scanned 300 files...
+2026-03-27 00:02:08,060 - INFO - Scanned 400 files...
+2026-03-27 00:02:09,535 - INFO - Scanned 500 files...
+2026-03-27 00:02:11,966 - INFO - Scanned 600 files...
+2026-03-27 00:02:14,694 - INFO - Scanned 700 files...
+2026-03-27 00:02:18,326 - INFO - Scanned 800 files...
+2026-03-27 00:02:21,382 - INFO - Scanned 900 files...
+2026-03-27 00:02:24,152 - INFO - Scanned 1000 files...
+2026-03-27 00:02:27,690 - INFO - Scanned 1100 files...
+2026-03-27 00:02:32,478 - INFO - Scanned 1200 files...
+2026-03-27 00:02:36,562 - INFO - Scanned 1300 files...
+2026-03-27 00:02:40,433 - INFO - Scanned 1400 files...
+2026-03-27 00:02:43,934 - INFO - Scanned 1500 files...
+2026-03-27 00:02:47,545 - INFO - Scanned 1600 files...
+2026-03-27 00:02:51,304 - INFO - Scanned 1700 files...
+2026-03-27 00:02:55,405 - INFO - Scanned 1800 files...
+2026-03-27 00:02:59,251 - INFO - Scanned 1900 files...
+2026-03-27 00:02:59,699 - WARNING - PNG file does not have exif data.
+2026-03-27 00:02:59,724 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:00,247 - INFO - Scanned 2000 files...
+2026-03-27 00:03:00,310 - WARNING - Could not read PDF D:Media\imedia\New folder\Credit Report\_12112023_en0.pdf: 
+2026-03-27 00:03:00,698 - WARNING - Could not hash D:Media\imedia\Screenshot\.pending-1703009536-Screenshot_20231212-234216.jpg: Truncated File Read
+2026-03-27 00:03:00,954 - WARNING - Could not hash D:Media\imedia\Screenshot\.pending-1703009678-Screenshot_20231212-234438.jpg: cannot identify image file 'D:Media\\imedia\\Screenshot\\.pending-1703009678-Screenshot_20231212-234438.jpg'
+2026-03-27 00:03:00,955 - WARNING - File format not recognized.
+2026-03-27 00:03:00,970 - WARNING - Could not hash D:Media\imedia\Screenshot\.pending-1703065491-Screenshot_20231213-151451.jpg: cannot identify image file 'D:Media\\imedia\\Screenshot\\.pending-1703065491-Screenshot_20231213-151451.jpg'
+2026-03-27 00:03:00,971 - WARNING - File format not recognized.
+2026-03-27 00:03:00,972 - WARNING - Could not hash D:Media\imedia\Screenshot\.pending-1703074829-Screenshot_20231213-175029.jpg: cannot identify image file 'D:Media\\imedia\\Screenshot\\.pending-1703074829-Screenshot_20231213-175029.jpg'
+2026-03-27 00:03:00,972 - WARNING - File format not recognized.
+2026-03-27 00:03:01,638 - WARNING - Could not read PDF D:Media\imedia\video\EAadhaar_0515700720932020231007140445_1810202315144.pdf: 
+2026-03-27 00:03:02,391 - INFO - Scanned 2100 files...
+2026-03-27 00:03:04,105 - INFO - Scanned 2200 files...
+2026-03-27 00:03:05,634 - INFO - Scanned 2300 files...
+2026-03-27 00:03:10,019 - INFO - Scanned 2400 files...
+2026-03-27 00:03:13,921 - INFO - Scanned 2500 files...
+2026-03-27 00:03:18,343 - INFO - Scanned 2600 files...
+2026-03-27 00:03:25,425 - INFO - Scanned 2700 files...
+2026-03-27 00:03:25,833 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:25,874 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:25,916 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:25,957 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:25,998 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,044 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,084 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,130 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,172 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,214 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,258 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,302 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,346 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,389 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,434 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,479 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,521 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,569 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,611 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,652 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,696 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,744 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,786 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,829 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,872 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,919 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:26,963 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,002 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,052 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,093 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,134 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,175 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,222 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,273 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,324 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,372 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,416 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,460 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,504 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,536 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,575 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,621 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,659 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,707 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,753 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,796 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,830 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,871 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,912 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,952 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:27,992 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,029 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,075 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,120 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,162 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,206 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,250 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,293 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,335 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,376 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,390 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,423 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,457 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,489 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,531 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,571 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,616 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,658 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,694 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,738 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,783 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,833 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,930 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:28,975 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,022 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,061 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,103 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,141 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,180 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,219 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,260 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,261 - INFO - Scanned 2800 files...
+2026-03-27 00:03:29,310 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,371 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,416 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,458 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,499 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,542 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,585 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,622 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,673 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,721 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,768 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,813 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,856 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,900 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,946 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:29,988 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,028 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,068 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,111 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,158 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,202 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,241 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,282 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,327 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,373 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:30,416 - WARNING - PNG file does not have exif data.
+2026-03-27 00:03:33,331 - INFO - Scanned 2900 files...
+2026-03-27 00:03:34,061 - INFO - Scan complete! Found 2931 files
+2026-03-27 00:03:34,062 - INFO - Finding similar images...
+2026-03-27 00:04:43,216 - INFO - Found 393 groups of similar images
+2026-03-27 00:04:43,217 - INFO - Organizing images...
+2026-03-27 00:04:44,241 - INFO - Organizing videos...
+2026-03-27 00:04:45,886 - INFO - Organizing PDFs...
+2026-03-27 00:04:46,084 - INFO - Organizing spreadsheets...
+2026-03-27 00:04:46,770 - ERROR - Error organizing spreadsheet D:Media\imedia\New folder\DashboardData.xlsx: [WinError 32] The process cannot access the file because it is being used by another process: 'D:Media\\imedia\\New folder\\DashboardData.xlsx'
+2026-03-27 00:04:46,775 - ERROR - Error organizing spreadsheet D:Media\imedia\New folder\Expenses sheet.xlsx: [WinError 32] The process cannot access the file because it is being used by another process: 'D:Media\\imedia\\New folder\\Expenses sheet.xlsx'
+2026-03-27 00:04:46,827 - ERROR - Error organizing spreadsheet D:Media\imedia\video\Expenses sheet.xlsx: [WinError 32] The process cannot access the file because it is being used by another process: 'D:Media\\imedia\\video\\Expenses sheet.xlsx'
+2026-03-27 00:04:47,116 - ERROR - Error organizing spreadsheet D:Projects\Book1.xlsx: [WinError 32] The process cannot access the file because it is being used by another process: 'D:Projects\\Book1.xlsx'
+2026-03-27 00:04:47,136 - ERROR - Error organizing spreadsheet D:TESTTEST\Projects\Book1.xlsx: [WinError 32] The process cannot access the file because it is being used by another process: 'D:TESTTEST\\Projects\\Book1.xlsx'
+2026-03-27 00:04:47,246 - INFO - 
+==================================================
+2026-03-27 00:04:47,246 - INFO - ORGANIZATION REPORT
+2026-03-27 00:04:47,246 - INFO - ==================================================
+2026-03-27 00:04:47,247 - INFO - Total Images: 2335
+2026-03-27 00:04:47,247 - INFO - Total Videos: 350
+2026-03-27 00:04:47,247 - INFO - Total PDFs: 199
+2026-03-27 00:04:47,247 - INFO - Total Spreadsheets: 6
+2026-03-27 00:04:47,247 - INFO - Organized to: D:ORGANIZED_MEDIA
+2026-03-27 00:04:47,248 - INFO - Report saved to: organization_report.json
+2026-03-27 00:04:47,248 - INFO - ==================================================
+

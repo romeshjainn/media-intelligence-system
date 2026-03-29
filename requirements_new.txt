@@ -1,0 +1,21 @@
+# Script 1 - File Type Classification
+python-magic-bin     # Windows (includes DLLs)
+# python-magic       # Linux / Mac
+
+# Script 2 - Duplicate Removal
+# (stdlib only — no extra packages needed)
+
+# Script 3 - Image Organization
+Pillow
+exifread
+
+# Script 4 - Video Organization
+hachoir
+# ffmpeg must be installed separately and added to PATH
+# Download: https://ffmpeg.org/download.html
+
+# Script 5 - Screenshot Detection
+Pillow               # already listed above
+opencv-python
+pytesseract          # optional — requires Tesseract OCR binary
+# Tesseract installer (Windows): https://github.com/UB-Mannheim/tesseract/wiki

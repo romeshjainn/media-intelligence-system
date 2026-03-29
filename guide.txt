@@ -1,0 +1,50 @@
+All 5 scripts are created. Here's a summary:
+
+  ---
+  5 Scripts Overview
+
+  ┌──────────────────────────┬───────────────────────────────────────┬───────────────────────────────────────┬───────────────────────────────────────────┐   
+  │          Script          │                Action                 │             Output Folder             │               Key Libraries               │   
+  ├──────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────────┤   
+  │ 01_classify_files.py     │ Sorts all files by MIME type          │ _CLASSIFIED/01_Images, 02_Videos,     │ python-magic-bin                          │   
+  │                          │                                       │ etc.                                  │                                           │   
+  ├──────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────────┤   
+  │ 02_remove_duplicates.py  │ Moves exact duplicates (SHA-256)      │ _DUPLICATES/                          │ stdlib only                               │   
+  ├──────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────────┤   
+  │ 03_organize_images.py    │ Sorts images by EXIF date → mtime     │ _ORGANIZED_IMAGES/YYYY/MM_Month/      │ Pillow, exifread                          │   
+  ├──────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────────┤   
+  │ 04_organize_videos.py    │ Sorts videos by ffprobe → hachoir →   │ _ORGANIZED_VIDEOS/YYYY/MM_Month/      │ hachoir + ffmpeg                          │   
+  │                          │ mtime                                 │                                       │                                           │   
+  ├──────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────┼───────────────────────────────────────────┤   
+  │ 05_detect_screenshots.py │ Detects & moves screenshots           │ _SCREENSHOTS/                         │ Pillow, opencv-python, pytesseract        │   
+  │                          │                                       │                                       │ (optional)                                │   
+  └──────────────────────────┴───────────────────────────────────────┴───────────────────────────────────────┴───────────────────────────────────────────┘   
+
+  ---
+  Usage (run from any folder or pass --folder)
+
+  # From target folder
+  cd D:/Photos
+  python 01_classify_files.py --dry-run   # preview first
+  python 01_classify_files.py             # apply
+
+  # Or pass folder explicitly
+  python 02_remove_duplicates.py --folder D:/Photos --keep oldest
+  python 03_organize_images.py --folder D:/Photos
+  python 04_organize_videos.py --folder D:/Videos
+  python 05_detect_screenshots.py --folder D:/Photos --threshold 2
+
+  Install dependencies
+
+  pip install python-magic-bin Pillow exifread hachoir opencv-python pytesseract
+  - ffmpeg: Download from ffmpeg.org and add to PATH (needed for Script 4)
+  - Tesseract: Optional, for OCR-based screenshot detection in Script 5
+
+  Key design choices
+
+  - All scripts skip their own output folders to prevent recursive processing
+  - --dry-run flag on every script — always preview before applying
+  - Nothing is deleted — duplicates and screenshots are moved, not removed
+  - Logs are written to a timestamped .log file in the scanned folder
+
+pip install python-magic pillow exifread opencv-python ffmpeg-python hachoir pytesseract
